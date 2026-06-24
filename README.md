@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2300&pause=700&color=7F5AF0&center=true&vCenter=true&width=750&lines=Data+%26+AI+Professional;Business+Analytics+Graduate;Python+%7C+SQL+%7C+Power+BI;Machine+Learning+%7C+Computer+Vision;Turning+data+into+decisions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2300&pause=700&color=7F5AF0&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+Graduate;Data+Analytics+Professional;Python+%7C+SQL+%7C+Power+BI;Machine+Learning+%7C+Computer+Vision;Building+AI+and+Analytics+Projects" alt="Typing SVG" />
 
 </div>
 
-### 🚀 Data & AI Professional | Analytics Builder | Applied ML Enthusiast
+### 🤖 Artificial Intelligence Graduate | Data Analytics Professional | Builder of applied AI systems
 
-> The best analysis does not just explain what happened. It helps people decide what to do next.
+> The best AI and analytics work does not just produce outputs. It turns complex data into decisions, automation, and real-world impact.
 
-I work across data analytics, applied AI, machine learning, dashboards, and automation. My background combines hands-on experience in Python, SQL, Power BI, Tableau, machine learning, computer vision, LLM workflows, and stakeholder-facing reporting.
+I work across applied AI, data analytics, machine learning, computer vision, dashboards, and automation. My background combines technical project delivery with stakeholder-facing reporting, teaching, and practical analytics experience.
 
-I enjoy building practical systems that turn messy data into useful outputs — whether that is a dashboard, a predictive model, a computer vision pipeline, or an AI workflow that saves people time.
+I have hands-on experience with Python, SQL, PyTorch, Scikit-learn, OpenAI APIs, Power BI, Tableau, Excel, computer vision, LLM workflow automation, and data visualisation.
 
 ---
 
-## Current Projects
+## Current AI Projects
 
 - 🤖 **autonomous-attendance-system**  
   A computer vision-based attendance system designed to automate identity detection and attendance tracking.
@@ -36,7 +36,7 @@ I enjoy building practical systems that turn messy data into useful outputs — 
 
 ---
 
-## Analytics Projects
+## Current Analytics Projects
 
 - 👥 **customer-segmentation**  
   A data analytics project focused on grouping customers based on behaviour, value, and patterns to support better business decisions.
@@ -44,34 +44,34 @@ I enjoy building practical systems that turn messy data into useful outputs — 
 - 📈 **demand-forecasting**  
   A forecasting project focused on predicting demand trends and supporting commercial planning decisions.
 
-Other analytics, AI, and dashboarding projects have also been completed and will be uploaded to GitHub soon.
+Other AI, analytics, automation, and dashboarding projects have also been completed and will be uploaded to GitHub soon.
 
 ---
 
 ## What I Work With
 
-**Data & Analytics**  
-Python · SQL · Power BI · Tableau · Excel · BigQuery · KPI Reporting · Data Visualisation
-
-**Machine Learning & AI**  
-Scikit-learn · PyTorch · OpenAI API · Predictive Modelling · LLM Workflows · Model Evaluation
+**AI & Machine Learning**  
+Python · PyTorch · Scikit-learn · OpenAI API · Predictive Modelling · LLM Workflows · Model Evaluation
 
 **Computer Vision**  
 OpenCV · CNNs · Object Detection · Image Classification · Tracking · Transfer Learning
 
-**Business & Delivery**  
-Stakeholder Reporting · Dashboard Development · Data Storytelling · Process Automation · Analytical Problem Solving
+**Data & Analytics**  
+SQL · Power BI · Tableau · Excel · BigQuery · KPI Reporting · Data Visualisation · Data Storytelling
+
+**Delivery & Communication**  
+Stakeholder Reporting · Dashboard Development · Technical Communication · Process Automation · Analytical Problem Solving
 
 ---
 
 ## Experience Snapshot
 
-- 🎓 Master of Artificial Intelligence, University of Technology Sydney  
-- 🎓 Bachelor of Information Technology, Data Analytics, University of Technology Sydney  
-- 🧠 Experience building LLM-based automation workflows using Python and OpenAI APIs  
-- 📊 Experience teaching and evaluating data visualisation, analytics, dashboards, and AI concepts  
-- 📈 Background in customer analytics, forecasting, operational reporting, and business insight generation  
-- 🛠️ Interested in applied AI, analytics engineering, BI dashboards, and real-world ML systems  
+- 🎓 Master of Artificial Intelligence — University of Technology Sydney  
+- 🎓 Bachelor of Information Technology, Data Analytics — University of Technology Sydney  
+- 🧠 Built and deployed LLM-based automation workflows using Python and OpenAI APIs  
+- 📊 Taught and evaluated data visualisation, dashboards, SQL, analytics, and applied AI concepts  
+- 🤖 Worked across machine learning, computer vision, LLM workflows, predictive modelling, and analytics reporting  
+- 📈 Interested in applied AI, analytics engineering, business intelligence, and real-world ML systems  
 
 ---
 
@@ -83,7 +83,8 @@ I use GitHub to document and organise projects across:
 - Computer vision systems
 - Data analytics and forecasting
 - Business intelligence dashboards
-- Automation and LLM-based workflows
+- LLM-based workflow automation
+- Practical tools that solve real problems
 
 ---
 
