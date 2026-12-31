@@ -16,6 +16,24 @@ I have hands-on experience with Python, SQL, PyTorch, Scikit-learn, OpenAI APIs,
 
 ## Current AI Projects
 
+## Featured Project
+
+### [NSE Research — Financial Forecasting & Data Engineering Platform](https://github.com/dhruvhpunjwani/nse-research-showcase)
+
+An end-to-end financial research desktop application integrating multi-source data ingestion, time-series machine learning, automated validation and next-session equity forecasting.
+
+- Engineered a validated historical dataset of 14,832 observations across 12 financial instruments.
+- Developed a searchable catalogue of 2,800+ securities with dynamic watchlist management.
+- Engineered 107 model-development features and evaluated multiple ML models against statistical benchmarks.
+- Implemented incremental data updates, corporate action reconciliation, forecast provenance and historical integrity safeguards.
+- Delivered a version-controlled Windows desktop application with a one-click launcher and documented user workflow.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Tkinter, SQLite, Git
+
+[View Project Showcase →](https://github.com/dhruvhpunjwani/nse-research-showcase)
+
+---
+
 - 🤖 **autonomous-attendance-system**  
   A computer vision-based attendance system designed to automate identity detection and attendance tracking.
 
